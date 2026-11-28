@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-27T23:26:09.796Z",
+  "checkedAt": "2026-11-28T22:09:35.129Z",
   "central": {
     "status": "ok",
     "list": 461,
@@ -14,17 +14,17 @@
   "local": {
     "status": "ok",
     "list": 4837,
-    "refreshed": 512,
+    "refreshed": 0,
     "detail": {
-      "fetched": 512,
-      "cached": 4325,
+      "fetched": 0,
+      "cached": 4837,
       "remaining": 0,
       "stale": 0
     }
   },
   "budget": {
     "central": 1,
-    "local": 522,
-    "date": "2026-11-28"
+    "local": 10,
+    "date": "2026-11-29"
   }
 }
