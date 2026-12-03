@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-02T13:07:32.300Z",
+ "checkedAt": "2026-12-03T17:22:53.421Z",
  "source": "https://www.mohw.go.kr/menu.es?mid=a60600000000",
  "posts": [
   {
@@ -443,14 +443,14 @@
    "listNo": "1489559",
    "seq": "1",
    "boardSido": "부산광역시",
-   "title": "부산광역시 수영구 통합돌봄 서비스 메뉴판(26년 3월말 기준)",
+   "title": "부산광역시 수영구 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "기준).pdf",
-   "sizeLabel": "334.48KB",
+   "file": "게시용).pdf",
+   "sizeLabel": "99.48KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60602000000&bid=0076&act=view&list_no=1489559&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0076&list_no=1489559&seq=1",
-   "sha256": "cc9fc9853968caa7830812eec32517bfef61c806483db7e1d44bb59ddeb02855",
-   "fetchedAt": "2026-10-17T11:13:32.483Z"
+   "sha256": "a7d9f421857bd746453226adbdfe1683bfc30e4af231d4f567380ad4f4ca6880",
+   "fetchedAt": "2026-12-03T17:22:08.618Z"
   },
   {
    "mid": "a60602000000",
@@ -458,14 +458,14 @@
    "listNo": "1489558",
    "seq": "1",
    "boardSido": "부산광역시",
-   "title": "부산광역시 서구 통합돌봄 서비스 메뉴판(26년 3월말 기준)",
+   "title": "부산광역시 서구 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "기준).pdf",
-   "sizeLabel": "335.55KB",
+   "file": "부산시서구_통합돌봄_서비스목록(누리집게시용).pdf",
+   "sizeLabel": "125.17KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60602000000&bid=0076&act=view&list_no=1489558&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0076&list_no=1489558&seq=1",
-   "sha256": "cdf534d78006f0da8fc58d7ea78d85b1e3054c762a46120a4008da0a02a536a5",
-   "fetchedAt": "2026-10-17T11:13:33.363Z"
+   "sha256": "25ee3b94a882903567c7e2fdf63734d4c1867d6c56f7c59f2a5714f288c34e4f",
+   "fetchedAt": "2026-12-03T17:22:10.516Z"
   },
   {
    "mid": "a60602000000",
@@ -473,14 +473,14 @@
    "listNo": "1489557",
    "seq": "1",
    "boardSido": "부산광역시",
-   "title": "부산광역시 사하구 통합돌봄 서비스 메뉴판 (26년 7월 기준)",
+   "title": "부산광역시 사하구 통합돌봄 서비스 메뉴판 (26년 11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "기준).pdf",
-   "sizeLabel": "173.99KB",
+   "file": "사하구_통합돌봄_서비스목록.pdf",
+   "sizeLabel": "214.88KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60602000000&bid=0076&act=view&list_no=1489557&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0076&list_no=1489557&seq=1",
-   "sha256": "61de01a6f65af59ee21193a96c10b6b6f20b4089fed0f311e1809e7158b98c79",
-   "fetchedAt": "2026-10-17T11:13:34.235Z"
+   "sha256": "6618124778296d51028583de90f40ae0dbf2c80b773cb4b25784a9f4578081d3",
+   "fetchedAt": "2026-12-03T17:22:12.907Z"
   },
   {
    "mid": "a60602000000",
@@ -503,14 +503,14 @@
    "listNo": "1489555",
    "seq": "1",
    "boardSido": "부산광역시",
-   "title": "부산광역시 북구 통합돌봄 서비스 메뉴판(26년 3월말 기준)",
+   "title": "부산광역시 북구 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "기준).pdf",
-   "sizeLabel": "323.41KB",
+   "file": "북구_통합돌봄_서비스목록_누리집게시용-1119.pdf",
+   "sizeLabel": "107.73KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60602000000&bid=0076&act=view&list_no=1489555&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0076&list_no=1489555&seq=1",
-   "sha256": "95c6cf68ba880e89118644e6a73e903ac983d3a02cb6fcf89f247d43e4cfdef4",
-   "fetchedAt": "2026-10-17T11:13:35.984Z"
+   "sha256": "b14a216202efe40087c6122041a0e0489277c22831c689b091da67d74bbe07a6",
+   "fetchedAt": "2026-12-03T17:22:14.504Z"
   },
   {
    "mid": "a60602000000",
@@ -533,14 +533,14 @@
    "listNo": "1489553",
    "seq": "1",
    "boardSido": "부산광역시",
-   "title": "부산광역시 동래구 통합돌봄 서비스 메뉴판(26년 3월말 기준)",
+   "title": "부산광역시 동래구 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-20",
    "file": "기준).pdf",
-   "sizeLabel": "271.02KB",
+   "sizeLabel": "271.17KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60602000000&bid=0076&act=view&list_no=1489553&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0076&list_no=1489553&seq=1",
-   "sha256": "c30d1e44cb2a7645bb89b546007c5e75ea50aef65c287a74c4627fb7b64b3e68",
-   "fetchedAt": "2026-10-17T11:18:31.769Z"
+   "sha256": "db3c1b20e734ee6b3414cc8ab2aa0824b7f6bfde8dad96cef41193ae3954641a",
+   "fetchedAt": "2026-12-03T17:22:16.892Z"
   },
   {
    "mid": "a60602000000",
@@ -548,14 +548,14 @@
    "listNo": "1489552",
    "seq": "1",
    "boardSido": "부산광역시",
-   "title": "부산광역시 동구 통합돌봄 서비스 메뉴판(26년 3월말 기준)",
+   "title": "부산광역시 동구 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "동구_서비스목록.pdf",
-   "sizeLabel": "68.24KB",
+   "file": "26.11.19.기준.pdf",
+   "sizeLabel": "128.08KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60602000000&bid=0076&act=view&list_no=1489552&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0076&list_no=1489552&seq=1",
-   "sha256": "2594191b7da05e754cb10911ccd6f9d72f49d96e3338649358e2bc02131e87c2",
-   "fetchedAt": "2026-10-17T11:18:32.611Z"
+   "sha256": "a63f80a8b7a833899d20e9c02286b04c6bc04bb91d70052600a63bed2a43e5f6",
+   "fetchedAt": "2026-12-03T17:22:18.496Z"
   },
   {
    "mid": "a60602000000",
@@ -563,14 +563,14 @@
    "listNo": "1489551",
    "seq": "1",
    "boardSido": "부산광역시",
-   "title": "부산광역시 남구 통합돌봄 서비스 메뉴판(26년 3월말 기준)",
+   "title": "부산광역시 남구 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "기준).pdf",
-   "sizeLabel": "245.35KB",
+   "file": "기준.pdf",
+   "sizeLabel": "136.41KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60602000000&bid=0076&act=view&list_no=1489551&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0076&list_no=1489551&seq=1",
-   "sha256": "0460ba5f01fff994e2514236a830a0921a40d8661cb95fea4f03f1006595116f",
-   "fetchedAt": "2026-10-17T11:18:33.483Z"
+   "sha256": "840da7fbe16ca819b1fc297167d56c823d1740beff0f00ad6c26f714dad3c38d",
+   "fetchedAt": "2026-12-03T17:22:20.107Z"
   },
   {
    "mid": "a60602000000",
@@ -608,14 +608,14 @@
    "listNo": "1489547",
    "seq": "1",
    "boardSido": "부산광역시",
-   "title": "부산광역시 강서구 통합돌봄 서비스 메뉴판(26년 3월말 기준)",
+   "title": "부산광역시 강서구 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "기준).pdf",
-   "sizeLabel": "325.5KB",
+   "file": "11.19.기준.pdf",
+   "sizeLabel": "84.45KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60602000000&bid=0076&act=view&list_no=1489547&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0076&list_no=1489547&seq=1",
-   "sha256": "06464ceca94a5406a4be753de29020097696bae25fc869810503bca3f4cf4a36",
-   "fetchedAt": "2026-10-17T11:18:36.057Z"
+   "sha256": "64799c04e2292ad5f2127ad078810f8652d10b47ecef92dee86b09dd1e2968ed",
+   "fetchedAt": "2026-12-03T17:22:21.554Z"
   },
   {
    "mid": "a60603000000",
@@ -2858,14 +2858,14 @@
    "listNo": "1489815",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 울릉군 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경상북도 울릉군 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "메뉴판.pdf",
-   "sizeLabel": "73.22KB",
+   "file": "기준).pdf",
+   "sizeLabel": "62.73KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489815&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489815&seq=1",
-   "sha256": "269f8501ceab23255859e237534edca2a0e17f6f4da6ce6ab0978c736017b07e",
-   "fetchedAt": "2026-10-17T11:16:44.071Z"
+   "sha256": "10724426149e19c67c610133cd6c532274053304043f3bc041d34a1b72f001b2",
+   "fetchedAt": "2026-12-03T17:22:22.860Z"
   },
   {
    "mid": "a60616000000",
@@ -2873,14 +2873,14 @@
    "listNo": "1489814",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 울진군 통합돌봄 서비스 메뉴판(26년 4월 기준)입니다.",
+   "title": "경상북도 울진군 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "수정본.pdf",
-   "sizeLabel": "97.09KB",
+   "file": "기준).pdf",
+   "sizeLabel": "88.9KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489814&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489814&seq=1",
-   "sha256": "e1a31f91e5447d9b9bec364b2c848391d57daad8942d2710e6cac3926b1a7b23",
-   "fetchedAt": "2026-10-17T11:16:44.918Z"
+   "sha256": "19fd112867a9c38a6e9992798f7b5168fb6dfad3d0a9459ac40936b2495ef308",
+   "fetchedAt": "2026-12-03T17:22:24.306Z"
   },
   {
    "mid": "a60616000000",
@@ -2888,14 +2888,14 @@
    "listNo": "1489813",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 봉화군 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경상북도 봉화군 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "메뉴판.pdf",
-   "sizeLabel": "107.49KB",
+   "file": "기준).pdf",
+   "sizeLabel": "80.61KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489813&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489813&seq=1",
-   "sha256": "213fce00d4d3369e80b3a8540a265f446e85bed04be9bf950baebbc72f6ab6ca",
-   "fetchedAt": "2026-10-17T11:16:45.768Z"
+   "sha256": "1ccac2ae4879dcded1e9ef16043fc5cb80fd38f886503866160b20cb56382e8a",
+   "fetchedAt": "2026-12-03T17:22:25.773Z"
   },
   {
    "mid": "a60616000000",
@@ -2903,14 +2903,14 @@
    "listNo": "1489812",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 예천군 통합돌봄 서비스 메뉴판(26년 4월 기준)입니다.",
+   "title": "경상북도 예천군 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "수정본.pdf",
-   "sizeLabel": "135.37KB",
+   "file": "기준).pdf",
+   "sizeLabel": "106.32KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489812&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489812&seq=1",
-   "sha256": "4e79eb421da1574377b77d951f707b49cd20afa42e297d78c97e9ff7731b3d83",
-   "fetchedAt": "2026-10-17T11:16:46.669Z"
+   "sha256": "53af2de5bf67ed6a858929aecd78843a4a558dd7ef434278dcac4d6417410f90",
+   "fetchedAt": "2026-12-03T17:22:27.219Z"
   },
   {
    "mid": "a60616000000",
@@ -2918,14 +2918,14 @@
    "listNo": "1489811",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 칠곡군 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경상북도 칠곡군 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "메뉴판.pdf",
-   "sizeLabel": "111.49KB",
+   "file": "기준).pdf",
+   "sizeLabel": "101.79KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489811&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489811&seq=1",
-   "sha256": "e2b685a262868e6eaf48270f0e4b374b682ff04a4314d5ca5dc0031757374588",
-   "fetchedAt": "2026-10-17T11:16:47.523Z"
+   "sha256": "d824555ca738d5ef8a79c034fd04e27116e3e28ac4db6355f005412e38ebbe79",
+   "fetchedAt": "2026-12-03T17:22:28.660Z"
   },
   {
    "mid": "a60616000000",
@@ -2933,14 +2933,14 @@
    "listNo": "1489810",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 성주군 통합돌봄 서비스 메뉴판(26년 4월말 기준)",
+   "title": "경상북도 성주군 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "4월말).pdf",
-   "sizeLabel": "68.82KB",
+   "file": "기준).pdf",
+   "sizeLabel": "89.74KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489810&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489810&seq=1",
-   "sha256": "60b4dc17ba7328e537e5af313125a7d452299f366c73864ebccf61c3a2706e60",
-   "fetchedAt": "2026-10-17T11:16:48.394Z"
+   "sha256": "95c1900dc25c1114332b0930eecda931fe275adbf625400e8fbcd0031529c150",
+   "fetchedAt": "2026-12-03T17:22:30.099Z"
   },
   {
    "mid": "a60616000000",
@@ -2948,14 +2948,14 @@
    "listNo": "1489809",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 고령군 통합돌봄 서비스 메뉴판(26년 4월말 기준)",
+   "title": "경상북도 고령군 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "4월말).pdf",
-   "sizeLabel": "113.75KB",
+   "file": "기준).pdf",
+   "sizeLabel": "78.62KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489809&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489809&seq=1",
-   "sha256": "5835a5659aa7207cfb4cd9215a7288bd671a25f2045f057ad005f5f5571fde0c",
-   "fetchedAt": "2026-10-17T11:16:49.245Z"
+   "sha256": "e37ba587c05adcee199cb03ab085ea492a4abf631e9d76ff7edafaf635c721fa",
+   "fetchedAt": "2026-12-03T17:22:31.533Z"
   },
   {
    "mid": "a60616000000",
@@ -2963,14 +2963,14 @@
    "listNo": "1489808",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 청도군 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경상북도 청도군 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "메뉴판.pdf",
-   "sizeLabel": "116.21KB",
+   "file": "기준).pdf",
+   "sizeLabel": "105.42KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489808&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489808&seq=1",
-   "sha256": "e91577fd7f1fe5d2844162221242349fc485c3e50d7a232bc1732b8f72e65ad4",
-   "fetchedAt": "2026-10-17T11:16:50.089Z"
+   "sha256": "4da641c3f9a5b63b1c3b43de7838ac0a5eda08d5f45e7a7ef4291f86817a1b82",
+   "fetchedAt": "2026-12-03T17:22:32.971Z"
   },
   {
    "mid": "a60616000000",
@@ -2978,14 +2978,14 @@
    "listNo": "1489807",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 영덕군 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경상북도 영덕군 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "메뉴판.pdf",
-   "sizeLabel": "91.49KB",
+   "file": "기준).pdf",
+   "sizeLabel": "78.81KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489807&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489807&seq=1",
-   "sha256": "d48c558fad6c2cdc39913dcaa37ff3c18a0fd8f0ac762ee86f4d47ce79d0c732",
-   "fetchedAt": "2026-10-17T11:16:50.946Z"
+   "sha256": "2908fffb9390d16570ab4e413b9e750d5ca80437d66cfdef1e43b286f5fa1526",
+   "fetchedAt": "2026-12-03T17:22:34.427Z"
   },
   {
    "mid": "a60616000000",
@@ -2993,14 +2993,14 @@
    "listNo": "1489806",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 영양군 통합돌봄 서비스 메뉴판(26년 6월 기준)",
+   "title": "경상북도 영양군 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
    "file": "기준).pdf",
-   "sizeLabel": "106.86KB",
+   "sizeLabel": "100.45KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489806&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489806&seq=1",
-   "sha256": "8ae6f8ca7b2b2fe3c35622be847393423e6c120588a9db7803d93908e651a533",
-   "fetchedAt": "2026-10-17T11:16:51.792Z"
+   "sha256": "d267832f3c1a163aa3f5ca123530ce36c239741d1cd9cc78fe626c5787ad21df",
+   "fetchedAt": "2026-12-03T17:22:35.879Z"
   },
   {
    "mid": "a60616000000",
@@ -3008,14 +3008,14 @@
    "listNo": "1489805",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 청송군 통합돌봄 서비스 메뉴판(26년 4월 기준)입니다.",
+   "title": "경상북도 청송군 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "수정본.pdf",
-   "sizeLabel": "83.09KB",
+   "file": "기준).pdf",
+   "sizeLabel": "65.23KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489805&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489805&seq=1",
-   "sha256": "93507c4ada77316f1d03f900edea9a375484b34470d6ad94d504ff516b350172",
-   "fetchedAt": "2026-10-17T11:19:22.428Z"
+   "sha256": "151299b162e424d2af88bdc16fc22afdd31c98ca1e0d1e5fbebae4ca52635bab",
+   "fetchedAt": "2026-12-03T17:22:37.164Z"
   },
   {
    "mid": "a60616000000",
@@ -3023,14 +3023,14 @@
    "listNo": "1489803",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 의성군 통합돌봄 서비스 메뉴판(26년 4월말 기준)",
+   "title": "경상북도 의성군 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "4월말).pdf",
-   "sizeLabel": "83.13KB",
+   "file": "기준).pdf",
+   "sizeLabel": "82.51KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489803&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489803&seq=1",
-   "sha256": "277c1465cd5807b8dec6ba717c16e7a9210ee6743dd2563724591ba16f75b12e",
-   "fetchedAt": "2026-10-17T11:19:23.277Z"
+   "sha256": "82fab4288fccefe138da5256920646c5dcd35b7dd3f90f7441ad6c48a7a0d0cc",
+   "fetchedAt": "2026-12-03T17:22:38.593Z"
   },
   {
    "mid": "a60616000000",
@@ -3038,14 +3038,14 @@
    "listNo": "1489802",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 경산시 통합돌봄 서비스 메뉴판(26년 4월 기준)입니다.",
+   "title": "경상북도 경산시 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "메뉴판.pdf",
-   "sizeLabel": "73.47KB",
+   "file": "기준).pdf",
+   "sizeLabel": "104.98KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489802&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489802&seq=1",
-   "sha256": "510f6d7de58eaf10d406d598b52f68ec7494bb60a9822a1a81f59c47696dd7ff",
-   "fetchedAt": "2026-10-17T11:19:24.123Z"
+   "sha256": "55c27f042b8df5c9cdbf7cf1d92b7ecfd1664aaceb675a192fa106612fcca026",
+   "fetchedAt": "2026-12-03T17:22:40.051Z"
   },
   {
    "mid": "a60616000000",
@@ -3053,14 +3053,14 @@
    "listNo": "1489801",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 문경시 통합돌봄 서비스 메뉴판(26년 4월 기준)입니다.",
+   "title": "경상북도 문경시 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "수정본.pdf",
-   "sizeLabel": "97.82KB",
+   "file": "기준).pdf",
+   "sizeLabel": "90.29KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489801&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489801&seq=1",
-   "sha256": "09b889cebe62690beb6a3cc0aa7db334d2e1c8bbe5140f5b7fde1e6712e859ed",
-   "fetchedAt": "2026-10-17T11:19:24.971Z"
+   "sha256": "d81c686ef0eb8417e7882749158c603ee57fc3dd9f93447b1cdeb9f9a435b517",
+   "fetchedAt": "2026-12-03T17:22:41.489Z"
   },
   {
    "mid": "a60616000000",
@@ -3068,14 +3068,14 @@
    "listNo": "1489800",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 상주시 통합돌봄 서비스 메뉴판(26년 6월 기준)",
+   "title": "경상북도 상주시 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
    "file": "기준).pdf",
-   "sizeLabel": "111.95KB",
+   "sizeLabel": "92.5KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489800&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489800&seq=1",
-   "sha256": "6d331c44f24a31903c851b23c0deb48ac5c2b11b423ecd34b34132d774d4bfc5",
-   "fetchedAt": "2026-10-17T11:19:25.829Z"
+   "sha256": "db76b7fe36a27b942071e2dbb6cc6875107cd25831cbfc26cb99d24f8efc28a3",
+   "fetchedAt": "2026-12-03T17:22:42.923Z"
   },
   {
    "mid": "a60616000000",
@@ -3083,14 +3083,14 @@
    "listNo": "1489799",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 영천시 통합돌봄 서비스 메뉴판(26년 4월말 기준)",
+   "title": "경상북도 영천시 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "4월말).pdf",
-   "sizeLabel": "94.14KB",
+   "file": "기준).pdf",
+   "sizeLabel": "90.83KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489799&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489799&seq=1",
-   "sha256": "e1b493249366d34115b9c130f231ee48329edfd63f4df448571df101e9085163",
-   "fetchedAt": "2026-10-17T11:19:26.724Z"
+   "sha256": "9c025673b7a286794e30199a7d7bcac07b83749d3687b1f54a7e5baff6768b61",
+   "fetchedAt": "2026-12-03T17:22:44.373Z"
   },
   {
    "mid": "a60616000000",
@@ -3098,14 +3098,14 @@
    "listNo": "1489798",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 영주시 통합돌봄 서비스 메뉴판 (26년 7월 기준)",
+   "title": "경상북도 영주시 통합돌봄 서비스 메뉴판 (26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "메뉴판(영주시)(260701기준).pdf",
-   "sizeLabel": "90.12KB",
+   "file": "기준).pdf",
+   "sizeLabel": "78.83KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489798&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489798&seq=1",
-   "sha256": "e7cbb5d16ef534562f87b5b8aeb229728419a633c7fed29413d775d8d3e70c44",
-   "fetchedAt": "2026-10-17T11:19:27.571Z"
+   "sha256": "b3ffd8a512afcf92c8ad78ec96467d874784042518d95ad0a026cde0a469ef9b",
+   "fetchedAt": "2026-12-03T17:22:45.651Z"
   },
   {
    "mid": "a60616000000",
@@ -3113,14 +3113,14 @@
    "listNo": "1489797",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 구미시 통합돌봄 서비스 메뉴판(26년 6월 기준)",
+   "title": "경상북도 구미시 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
    "file": "기준).pdf",
-   "sizeLabel": "141.72KB",
+   "sizeLabel": "97KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489797&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489797&seq=1",
-   "sha256": "f1a7215c44f623602f486ad7128d5cdcd5b48e72eca5d172628c47adac91a3b0",
-   "fetchedAt": "2026-10-17T11:19:28.428Z"
+   "sha256": "112a3ba2eec3842f050f5035d345306dd5d28b4c2efcc16bade4fbb2121fdd99",
+   "fetchedAt": "2026-12-03T17:22:47.098Z"
   },
   {
    "mid": "a60616000000",
@@ -3128,14 +3128,14 @@
    "listNo": "1489796",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 안동시 통합돌봄 서비스 메뉴판(26년 5월말 기준)",
+   "title": "경상북도 안동시 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
    "file": "기준).pdf",
-   "sizeLabel": "114.78KB",
+   "sizeLabel": "113.23KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489796&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489796&seq=1",
-   "sha256": "132f2918520667a89f75e3a177ce77271ca38592454e92654fdb0914108e562c",
-   "fetchedAt": "2026-10-17T11:19:29.263Z"
+   "sha256": "431177bdaa211eb8c597d111651c779a9e5c54c3c8e5ce9922f9f90b5ff2c47f",
+   "fetchedAt": "2026-12-03T17:22:48.541Z"
   },
   {
    "mid": "a60616000000",
@@ -3143,14 +3143,14 @@
    "listNo": "1489795",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 김천시 통합돌봄 서비스 메뉴판(26년 4월말 기준)",
+   "title": "경상북도 김천시 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
-   "file": "4월말).pdf",
-   "sizeLabel": "88.09KB",
+   "file": "기준).pdf",
+   "sizeLabel": "95.98KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489795&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489795&seq=1",
-   "sha256": "c2fc8178270247f14c1be98239d867d8fc5df6043e4bcb069c12b89a22e1b8d1",
-   "fetchedAt": "2026-10-17T11:19:30.134Z"
+   "sha256": "02bb6e214a72e61f0b5743d7e2c0a68bd70e5d8384bdd76ac28bb045b60391a0",
+   "fetchedAt": "2026-12-03T17:22:49.995Z"
   },
   {
    "mid": "a60616000000",
@@ -3158,14 +3158,14 @@
    "listNo": "1489794",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 경주시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경상북도 경주시 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-25",
-   "file": "메뉴판.pdf",
-   "sizeLabel": "90.45KB",
+   "file": "기준).pdf",
+   "sizeLabel": "79.73KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489794&tag=&nPage=3",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489794&seq=1",
-   "sha256": "72b2eda1bd7b772497b97096467b4612ca512b349dfb3f125f3427945f995d11",
-   "fetchedAt": "2026-10-17T11:19:30.975Z"
+   "sha256": "56a0a544f0568b4b309f0454eae78fe12055440bba652e5f5afd3c46aa1f5dec",
+   "fetchedAt": "2026-12-03T17:22:51.271Z"
   },
   {
    "mid": "a60616000000",
@@ -3173,14 +3173,14 @@
    "listNo": "1489793",
    "seq": "1",
    "boardSido": "경상북도",
-   "title": "경상북도 포항시 통합돌봄 서비스 메뉴판(26년 6월 기준)",
+   "title": "경상북도 포항시 통합돌봄 서비스 메뉴판(26년 11월 기준)",
    "postedAt": "2026-03-25",
    "file": "기준).pdf",
-   "sizeLabel": "177.09KB",
+   "sizeLabel": "124.12KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60616000000&bid=0090&act=view&list_no=1489793&tag=&nPage=3",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0090&list_no=1489793&seq=1",
-   "sha256": "048a0b9e1e3328f027f2bca7905003d9a209d4784d14e2150f32d87cd9b9ae1e",
-   "fetchedAt": "2026-10-17T11:19:31.847Z"
+   "sha256": "707696fe2abd86fe6c284552f7fd3be5f5faf8dea032268824795e6f231c5bec",
+   "fetchedAt": "2026-12-03T17:22:52.720Z"
   },
   {
    "mid": "a60617000000",

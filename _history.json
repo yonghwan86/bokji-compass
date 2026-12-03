@@ -1719,5 +1719,46 @@
     "changed": 0
    }
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "checkedAt": "2026-12-03T17:23:06.856Z",
+  "mode": "daily",
+  "gateOk": true,
+  "moneyChanged": 0,
+  "sources": [
+   {
+    "source": "gov24",
+    "status": "ok",
+    "total": 10899,
+    "added": 6,
+    "removed": 0,
+    "changed": 63
+   },
+   {
+    "source": "bokjiro-central",
+    "status": "ok",
+    "total": 461,
+    "added": 0,
+    "removed": 0,
+    "changed": 0
+   },
+   {
+    "source": "bokjiro-local",
+    "status": "ok",
+    "total": 4838,
+    "added": 2,
+    "removed": 1,
+    "changed": 536
+   },
+   {
+    "source": "mohw",
+    "status": "ok",
+    "total": 230,
+    "added": 0,
+    "removed": 0,
+    "changed": 30
+   }
+  ]
  }
 ]
