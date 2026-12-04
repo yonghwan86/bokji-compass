@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-03T17:22:53.421Z",
+ "checkedAt": "2026-12-04T22:33:07.487Z",
  "source": "https://www.mohw.go.kr/menu.es?mid=a60600000000",
  "posts": [
   {
@@ -1148,14 +1148,14 @@
    "listNo": "1489587",
    "seq": "1",
    "boardSido": "세종특별자치시",
-   "title": "세종특별자치시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "세종특별자치시 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-20",
-   "file": "목록.pdf",
-   "sizeLabel": "138.52KB",
+   "file": "메뉴판.pdf",
+   "sizeLabel": "207.16KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60608000000&bid=0082&act=view&list_no=1489587&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0082&list_no=1489587&seq=1",
-   "sha256": "d166d893c5c509ab738320f796d5c1536c665ff9dd99ba0a1819e35241a56bad",
-   "fetchedAt": "2026-10-17T11:14:15.676Z"
+   "sha256": "2185758327ca63e80e26c02e516970738ff46a4e45f420568e3e7d03fe3424d2",
+   "fetchedAt": "2026-12-04T22:32:13.677Z"
   },
   {
    "mid": "a60609000000",
@@ -1448,14 +1448,14 @@
    "listNo": "1489619",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 연천군 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경기도 연천군 통합돌봄 서비스 메뉴판(&#x27;26.11월 기준)",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "84.98KB",
+   "sizeLabel": "80.97KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489619&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489619&seq=1",
-   "sha256": "e8a3844dbbaf8196211db9cb915ab52997958a0f34cf2e130cca36f627f0b600",
-   "fetchedAt": "2026-10-17T11:15:00.473Z"
+   "sha256": "a942b9978bc4fc15c967abd61bb95006d69aa3be77ad39b49f37ea92d77bf8b1",
+   "fetchedAt": "2026-12-04T22:32:15.202Z"
   },
   {
    "mid": "a60611000000",
@@ -1465,7 +1465,7 @@
    "boardSido": "경기도",
    "title": "경기도 가평군 통합돌봄 서비스 메뉴판(26년 4월 기준)",
    "postedAt": "2026-03-20",
-   "file": "수정).pdf",
+   "file": "기준).pdf.pdf",
    "sizeLabel": "109.58KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489618&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489618&seq=1",
@@ -1478,14 +1478,14 @@
    "listNo": "1489617",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 과천시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경기도 과천시 통합돌봄 서비스 메뉴판(26년 3월 기준)",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
    "sizeLabel": "87.09KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489617&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489617&seq=1",
    "sha256": "8aaf2e413b66cdf9542394b9b34931541e1eab6369ecb3183bdf64ecf830e6f9",
-   "fetchedAt": "2026-10-17T11:15:02.153Z"
+   "fetchedAt": "2026-12-04T22:32:16.739Z"
   },
   {
    "mid": "a60611000000",
@@ -1493,14 +1493,14 @@
    "listNo": "1489616",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 동두천시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경기도 동두천시 통합돌봄 서비스 메뉴판(&#x27;26.11월 기준)",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "78.32KB",
+   "sizeLabel": "72.7KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489616&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489616&seq=1",
-   "sha256": "d3276c0e82a36491b6ad9975dc9f124acb1da94ad881ff4d6d533c8b930f2ff5",
-   "fetchedAt": "2026-10-17T11:15:03.002Z"
+   "sha256": "1228a81d1ec31b3c1ef98ba77ac6c492b54e4aa5423c1d194dabd7548ee98f67",
+   "fetchedAt": "2026-12-04T22:32:18.117Z"
   },
   {
    "mid": "a60611000000",
@@ -1508,14 +1508,14 @@
    "listNo": "1489615",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 여주시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경기도 여주시 통합돌봄 서비스 메뉴판(&#x27;26.11월 기준)",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "93.48KB",
+   "sizeLabel": "110.01KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489615&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489615&seq=1",
-   "sha256": "53b19687909edc72ca0a191bd91ef4c375a4ddb7438d537654dc11c155221ad0",
-   "fetchedAt": "2026-10-17T11:15:03.849Z"
+   "sha256": "7edb62506fdac33d462fb1dfa21a489f1a1f92854563b0c1344f64c4c652db66",
+   "fetchedAt": "2026-12-04T22:32:19.645Z"
   },
   {
    "mid": "a60611000000",
@@ -1523,14 +1523,14 @@
    "listNo": "1489614",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 양평군 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경기도 양평군 통합돌봄 서비스 메뉴판(&#x27;26.11월 기준)",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "87.34KB",
+   "sizeLabel": "71.39KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489614&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489614&seq=1",
-   "sha256": "8125e443fff24f9ea794d9b749788bbeed513c9e81c7672969e3a0b11209813f",
-   "fetchedAt": "2026-10-17T11:15:04.676Z"
+   "sha256": "fa09f66edec340abf953c2b7f12b94a656f443c42f1c7cb31a7f56f6cebaef80",
+   "fetchedAt": "2026-12-04T22:32:21.028Z"
   },
   {
    "mid": "a60611000000",
@@ -1538,14 +1538,14 @@
    "listNo": "1489613",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 의왕시 통합돌봄 서비스 메뉴판",
+   "title": "경기도 의왕시 통합돌봄 서비스 메뉴판(&#x27;26.11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "메뉴판(수정).pdf",
-   "sizeLabel": "92.1KB",
+   "file": "메뉴판.pdf",
+   "sizeLabel": "88.31KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489613&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489613&seq=1",
-   "sha256": "2dd45327c7483e13b88bb7a64bb19104f1e6beb3ad33ea34dd1d28fc9665add8",
-   "fetchedAt": "2026-10-17T11:15:05.545Z"
+   "sha256": "205c53d40bf4e3f59739052141b5e719284bc9290c6d9f477fe88b3e9be1302e",
+   "fetchedAt": "2026-12-04T22:32:22.423Z"
   },
   {
    "mid": "a60611000000",
@@ -1553,14 +1553,14 @@
    "listNo": "1489612",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 포천시 통합돌봄 서비스 메뉴판",
+   "title": "경기도 포천시 통합돌봄 서비스 메뉴판(&#x27;26.11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "메뉴판(수정).pdf",
-   "sizeLabel": "111.14KB",
+   "file": "메뉴판.pdf",
+   "sizeLabel": "142.34KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489612&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489612&seq=1",
-   "sha256": "e577723ae7dfd72df2a9142977a1d52533fedae470d3039d8b8f14ab3cdfe518",
-   "fetchedAt": "2026-10-17T11:15:06.402Z"
+   "sha256": "a5b59882961d8fd62e57df42635fa7a3f578a54a5e62d3dd8642b8d2da466136",
+   "fetchedAt": "2026-12-04T22:32:24.086Z"
   },
   {
    "mid": "a60611000000",
@@ -1568,14 +1568,14 @@
    "listNo": "1489611",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 구리시 통합돌봄 서비스 메뉴판",
+   "title": "경기도 구리시 통합돌봄 서비스 메뉴판(&#x27;26.11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "메뉴판(수정).pdf",
-   "sizeLabel": "121.3KB",
+   "file": "메뉴판.pdf",
+   "sizeLabel": "130.76KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489611&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489611&seq=1",
-   "sha256": "82d386bb1c37df03c8ff1903fdb12338f8727496f6d82fc17d555f7f4581670f",
-   "fetchedAt": "2026-10-17T11:15:07.239Z"
+   "sha256": "5769ab454d71d3dd09d5eb9b20204490788e6f670f19da521fd729f33b04178f",
+   "fetchedAt": "2026-12-04T22:32:25.612Z"
   },
   {
    "mid": "a60611000000",
@@ -1598,14 +1598,14 @@
    "listNo": "1489609",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 이천시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경기도 이천시 통합돌봄 서비스 메뉴판(26년 3월 기준)",
    "postedAt": "2026-03-20",
    "file": "메뉴판(이천시)_수정.pdf",
    "sizeLabel": "89.95KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489609&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489609&seq=1",
    "sha256": "45fe2222fbad20b9873fb65eaec20f1cc680e0bd71013cf04d4da4c61e4ba633",
-   "fetchedAt": "2026-10-17T11:18:44.750Z"
+   "fetchedAt": "2026-12-04T22:32:26.996Z"
   },
   {
    "mid": "a60611000000",
@@ -1628,14 +1628,14 @@
    "listNo": "1489606",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 군포시 통합돌봄 서비스 메뉴판 (26년 6월 기준)",
+   "title": "경기도 군포시 통합돌봄 서비스 메뉴판(&#x27;26.11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "메뉴판(260622).pdf",
-   "sizeLabel": "117.96KB",
+   "file": "메뉴판.pdf",
+   "sizeLabel": "103.12KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489606&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489606&seq=1",
-   "sha256": "253a87ec666858591976b49b1c7188d05c8f9dd4a7883d00fb28813f72640758",
-   "fetchedAt": "2026-10-17T11:18:46.453Z"
+   "sha256": "db60845a1b8598e55008dc03d99f8f23a9e2d532358a04853d59ff711ba50552",
+   "fetchedAt": "2026-12-04T22:32:28.382Z"
   },
   {
    "mid": "a60611000000",
@@ -1658,14 +1658,14 @@
    "listNo": "1489604",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 양주시 통합돌봄 서비스 메뉴판",
+   "title": "경기도 양주시 통합돌봄 서비스 메뉴판(&#x27;26.11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "메뉴판(수정).pdf",
-   "sizeLabel": "101.67KB",
+   "file": "메뉴판.pdf",
+   "sizeLabel": "101.36KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489604&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489604&seq=1",
-   "sha256": "04afa279359027f42d9f9cb8d3f4cf73f844633d0ba87b19e4b01c1c8422dcf9",
-   "fetchedAt": "2026-10-17T11:18:48.136Z"
+   "sha256": "3f96666dd4b4e9f549ff8c46095198e05171250a679fc869b57e6dde6c00cf19",
+   "fetchedAt": "2026-12-04T22:32:29.753Z"
   },
   {
    "mid": "a60611000000",
@@ -1688,14 +1688,14 @@
    "listNo": "1489602",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 광주시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경기도 광주시 통합돌봄 서비스 메뉴판(26년 3월 기준)",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
    "sizeLabel": "98.36KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489602&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489602&seq=1",
    "sha256": "e0e923836db1e6e86884af5e9dd00d181791cf40855f7796880e6881fbe5cef7",
-   "fetchedAt": "2026-10-17T11:18:49.901Z"
+   "fetchedAt": "2026-12-04T22:32:31.132Z"
   },
   {
    "mid": "a60611000000",
@@ -1703,14 +1703,14 @@
    "listNo": "1489601",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 의정부시 통합돌봄 서비스 메뉴판(26년 4월 기준)",
+   "title": "경기도 의정부시 통합돌봄 서비스 메뉴판(&#x27;26.11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "메뉴판(수정).pdf",
-   "sizeLabel": "124.32KB",
+   "file": "메뉴판.pdf",
+   "sizeLabel": "147.54KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489601&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489601&seq=1",
-   "sha256": "075827d7a49012ce83190cc7d31b11659c38019c3418e0a81c6e5c7a752a7758",
-   "fetchedAt": "2026-10-17T11:18:50.750Z"
+   "sha256": "6a6cb68f99227164fb62fe7371b9b04295fa1cba367aafd612bfeecf9bab7dd8",
+   "fetchedAt": "2026-12-04T22:32:32.660Z"
   },
   {
    "mid": "a60611000000",
@@ -1718,14 +1718,14 @@
    "listNo": "1489600",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 김포시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경기도 김포시 통합돌봄 서비스 메뉴판(26년 3월 기준)",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
    "sizeLabel": "95.4KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489600&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489600&seq=1",
    "sha256": "d62bd61c8214a380b0948ab8ac1eaae025eae2cb6d732ef4312313fe0787a195",
-   "fetchedAt": "2026-10-17T11:18:51.696Z"
+   "fetchedAt": "2026-12-04T22:32:34.053Z"
   },
   {
    "mid": "a60611000000",
@@ -1733,14 +1733,14 @@
    "listNo": "1489599",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 파주시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경기도 파주시 통합돌봄 서비스 메뉴판(26년 3월 기준)",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
    "sizeLabel": "159.58KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489599&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489599&seq=1",
    "sha256": "70142a5c797b1681c3af5cafa85b2281e20c98f7f6921260acb08a60b8b53f64",
-   "fetchedAt": "2026-10-17T11:18:52.551Z"
+   "fetchedAt": "2026-12-04T22:32:35.612Z"
   },
   {
    "mid": "a60611000000",
@@ -1763,14 +1763,14 @@
    "listNo": "1489597",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 안양시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경기도 안양시 통합돌봄 서비스 메뉴판(26년 3월 기준)",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
    "sizeLabel": "116.4KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489597&tag=&nPage=3",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489597&seq=1",
    "sha256": "45df08b2fee4ba199cb236297086ae4b96f2525bda1b7861b8c2dead3f7e5cc5",
-   "fetchedAt": "2026-10-17T11:18:54.261Z"
+   "fetchedAt": "2026-12-04T22:32:37.011Z"
   },
   {
    "mid": "a60611000000",
@@ -1778,14 +1778,14 @@
    "listNo": "1489596",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 평택시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경기도 평택시 통합돌봄 서비스 메뉴판(&#x27;26.11월 기준)",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "93.67KB",
+   "sizeLabel": "97.23KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489596&tag=&nPage=3",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489596&seq=1",
-   "sha256": "38d57538a97be3dd01fc9ba22ad9c05e7651c68f19c4d24a28819b1109376756",
-   "fetchedAt": "2026-10-17T11:18:55.108Z"
+   "sha256": "0c1118555b7ef05a7bde840d97f5f773f5b2e8095d12f5dfd6615006a98f81a1",
+   "fetchedAt": "2026-12-04T22:32:38.390Z"
   },
   {
    "mid": "a60611000000",
@@ -1793,14 +1793,14 @@
    "listNo": "1489595",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 안산시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경기도 안산시 통합돌봄 서비스 메뉴판(26년 3월 기준)",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
    "sizeLabel": "104.33KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489595&tag=&nPage=3",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489595&seq=1",
    "sha256": "e6a7f0e9d346a6fb0ad7bb5354d0ff19459c41b66350db328b26df30bc0df49d",
-   "fetchedAt": "2026-10-17T11:18:55.956Z"
+   "fetchedAt": "2026-12-04T22:32:39.782Z"
   },
   {
    "mid": "a60611000000",
@@ -1808,14 +1808,14 @@
    "listNo": "1489594",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 남양주시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경기도 남양주시 통합돌봄 서비스 메뉴판(26년 3월 기준)",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
    "sizeLabel": "108.2KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489594&tag=&nPage=3",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489594&seq=1",
    "sha256": "b535447b13aa0140f388697165edef74164bb3a7f020d0e800dd561e84680a81",
-   "fetchedAt": "2026-10-17T11:18:56.818Z"
+   "fetchedAt": "2026-12-04T22:32:41.168Z"
   },
   {
    "mid": "a60611000000",
@@ -1838,14 +1838,14 @@
    "listNo": "1489592",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 성남시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "경기도 성남시 통합돌봄 서비스 메뉴판(26년 3월 기준)",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
    "sizeLabel": "83.89KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489592&tag=&nPage=3",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489592&seq=1",
    "sha256": "02c251e2f5e86aaf86bdc25f0892619eea4d5e76deb57def9aee946faecac420",
-   "fetchedAt": "2026-10-17T11:18:58.550Z"
+   "fetchedAt": "2026-12-04T22:32:42.554Z"
   },
   {
    "mid": "a60611000000",
@@ -1853,14 +1853,14 @@
    "listNo": "1489591",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 화성시 통합돌봄 서비스 메뉴판(26년 4월말 기준)",
+   "title": "경기도 화성시 통합돌봄 서비스 메뉴판(&#x27;26.11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "메뉴판(수정).pdf",
-   "sizeLabel": "139.04KB",
+   "file": "메뉴판.pdf",
+   "sizeLabel": "129.02KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489591&tag=&nPage=3",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489591&seq=1",
-   "sha256": "91137947cb411e9d57e464aa7c00a6e1f6fbe1af160c5d5b1eea44d9d18cf619",
-   "fetchedAt": "2026-10-17T11:18:59.413Z"
+   "sha256": "6cd7abfd70b6610ab8b6d55c183abb41480f8b6b1eef50fdb1736ac61eedfac0",
+   "fetchedAt": "2026-12-04T22:32:44.090Z"
   },
   {
    "mid": "a60611000000",
@@ -1868,14 +1868,14 @@
    "listNo": "1489590",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 고양시 통합돌봄 서비스 메뉴판",
+   "title": "경기도 고양시 통합돌봄 서비스 메뉴판(&#x27;26.11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "메뉴판(수정).pdf",
-   "sizeLabel": "123.93KB",
+   "file": "메뉴판.pdf",
+   "sizeLabel": "133.78KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489590&tag=&nPage=3",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489590&seq=1",
-   "sha256": "ec42b4611e63b8268a9f2571c32f7f2e03f8d9425f63ec71969badb3c23d4afc",
-   "fetchedAt": "2026-10-17T11:19:00.254Z"
+   "sha256": "7c5d5f92f0a87f19c453a51c1a75191195f4f9a6c522e6dbc1c542a1dc4a1f3e",
+   "fetchedAt": "2026-12-04T22:32:45.613Z"
   },
   {
    "mid": "a60611000000",
@@ -1883,14 +1883,14 @@
    "listNo": "1489589",
    "seq": "1",
    "boardSido": "경기도",
-   "title": "경기도 용인시 통합돌봄 서비스 메뉴판(26년 4월 기준)",
+   "title": "경기도 용인시 통합돌봄 서비스 메뉴판(&#x27;26.11월 기준)",
    "postedAt": "2026-03-20",
-   "file": "수정).pdf",
-   "sizeLabel": "116.35KB",
+   "file": "메뉴판.pdf",
+   "sizeLabel": "96.64KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60611000000&bid=0085&act=view&list_no=1489589&tag=&nPage=3",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0085&list_no=1489589&seq=1",
-   "sha256": "a5ba5561090f42a073ecb7daa45b2a2f0da1c4658016e30fdaa637276fe8d463",
-   "fetchedAt": "2026-10-17T11:19:01.111Z"
+   "sha256": "1d6f713ea06e4603305ee929561241dea238cf50fb939e04e498200de2a17945",
+   "fetchedAt": "2026-12-04T22:32:46.992Z"
   },
   {
    "mid": "a60611000000",
@@ -2318,14 +2318,14 @@
    "listNo": "1489678",
    "seq": "1",
    "boardSido": "전북특별자치도",
-   "title": "전북특별자치도 부안군 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "전북특별자치도 부안군 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "231.28KB",
+   "sizeLabel": "140.36KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60614000000&bid=0088&act=view&list_no=1489678&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0088&list_no=1489678&seq=1",
-   "sha256": "819c9dc8e27cd0a9f9182be3541d5b701fab09eb9b3a218226d2b44cf2f04bc5",
-   "fetchedAt": "2026-10-17T11:15:52.277Z"
+   "sha256": "4b04b0049b323ae4f4dc6986454b00d438c1c1a08d4595fc563e705ad6cabc7c",
+   "fetchedAt": "2026-12-04T22:32:48.507Z"
   },
   {
    "mid": "a60614000000",
@@ -2333,14 +2333,14 @@
    "listNo": "1489677",
    "seq": "1",
    "boardSido": "전북특별자치도",
-   "title": "전북특별자치도 고창군 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "전북특별자치도 고창군 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "95.94KB",
+   "sizeLabel": "96.42KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60614000000&bid=0088&act=view&list_no=1489677&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0088&list_no=1489677&seq=1",
-   "sha256": "c5c9d33e9c041398d984c98a3ca50ffac8411bfc8023bb87f0b325fe17cee76d",
-   "fetchedAt": "2026-10-17T11:15:53.110Z"
+   "sha256": "3512a1f56a52d5ae04a10841eef2792f51bad19af519dad797c998d7766549d6",
+   "fetchedAt": "2026-12-04T22:32:49.891Z"
   },
   {
    "mid": "a60614000000",
@@ -2348,14 +2348,14 @@
    "listNo": "1489676",
    "seq": "1",
    "boardSido": "전북특별자치도",
-   "title": "전북특별자치도 순창군 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "전북특별자치도 순창군 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "103.35KB",
+   "sizeLabel": "109.21KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60614000000&bid=0088&act=view&list_no=1489676&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0088&list_no=1489676&seq=1",
-   "sha256": "26c5b3d9d96e20c546cb4f02976d008dab96171f7ec05ca55baad61280fdc30f",
-   "fetchedAt": "2026-10-17T11:15:53.966Z"
+   "sha256": "bf5f41c85cb9243113053c197b8bb4d7132f469f95d9d193b0a28f893b88899a",
+   "fetchedAt": "2026-12-04T22:32:51.286Z"
   },
   {
    "mid": "a60614000000",
@@ -2363,14 +2363,14 @@
    "listNo": "1489675",
    "seq": "1",
    "boardSido": "전북특별자치도",
-   "title": "전북특별자치도 임실군 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "전북특별자치도 임실군 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "120.14KB",
+   "sizeLabel": "118.08KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60614000000&bid=0088&act=view&list_no=1489675&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0088&list_no=1489675&seq=1",
-   "sha256": "b40a94be99eb3c11dc0c09874bda5089ef3eacc2fad62d91d8f0d404aec3dc65",
-   "fetchedAt": "2026-10-17T11:15:54.809Z"
+   "sha256": "4c235f1a48d2371a08e75b341db4ac5b3565c452b5e8893ab30b0b5c3297ac70",
+   "fetchedAt": "2026-12-04T22:32:52.664Z"
   },
   {
    "mid": "a60614000000",
@@ -2378,14 +2378,14 @@
    "listNo": "1489674",
    "seq": "1",
    "boardSido": "전북특별자치도",
-   "title": "전북특별자치도 장수군 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "전북특별자치도 장수군 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "107.85KB",
+   "sizeLabel": "77.9KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60614000000&bid=0088&act=view&list_no=1489674&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0088&list_no=1489674&seq=1",
-   "sha256": "a58011efd4affec79fc359e068b2fe56028c66ae133ce9f55068208ec157efda",
-   "fetchedAt": "2026-10-17T11:15:55.664Z"
+   "sha256": "650ff1f1d2684a8dee0ee5cd43c0de0ac81afac598988f924c01ad29cf5954fd",
+   "fetchedAt": "2026-12-04T22:32:53.913Z"
   },
   {
    "mid": "a60614000000",
@@ -2393,14 +2393,14 @@
    "listNo": "1489673",
    "seq": "1",
    "boardSido": "전북특별자치도",
-   "title": "전북특별자치도 무주군 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "전북특별자치도 무주군 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "102KB",
+   "sizeLabel": "66.91KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60614000000&bid=0088&act=view&list_no=1489673&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0088&list_no=1489673&seq=1",
-   "sha256": "899b7a7169aaabed2f3dd822cb7c43d745305d73b4a7c64a17679338c3548cac",
-   "fetchedAt": "2026-10-17T11:15:56.508Z"
+   "sha256": "93eb83f64838f3a51d77af99cd41661a4fa9407b1724ff16ad7aed8cc2ff8c8a",
+   "fetchedAt": "2026-12-04T22:32:55.157Z"
   },
   {
    "mid": "a60614000000",
@@ -2408,14 +2408,14 @@
    "listNo": "1489672",
    "seq": "1",
    "boardSido": "전북특별자치도",
-   "title": "전북특별자치도 진안군 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "전북특별자치도 진안군 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "157.75KB",
+   "sizeLabel": "133.12KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60614000000&bid=0088&act=view&list_no=1489672&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0088&list_no=1489672&seq=1",
-   "sha256": "dcc2c467acabb100875ad022601d5be700c543e45cc1542374a2a1ac62d42a3b",
-   "fetchedAt": "2026-10-17T11:15:57.363Z"
+   "sha256": "18e4ec5e24288b16087a75bc258df8b8f3d531349c8d956d3cfc9da81168b566",
+   "fetchedAt": "2026-12-04T22:32:56.683Z"
   },
   {
    "mid": "a60614000000",
@@ -2423,14 +2423,14 @@
    "listNo": "1489671",
    "seq": "1",
    "boardSido": "전북특별자치도",
-   "title": "전북특별자치도 완주군 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "전북특별자치도 완주군 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "117.34KB",
+   "sizeLabel": "119.09KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60614000000&bid=0088&act=view&list_no=1489671&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0088&list_no=1489671&seq=1",
-   "sha256": "1c6b6207caef6df2e1339b7c7ec99b4a81715daf8337b7c7ed923cac7d975748",
-   "fetchedAt": "2026-10-17T11:15:58.246Z"
+   "sha256": "5a0535caac152850b33b9d006e57ac86d5b6f70580f81459e616da01d39e4f2e",
+   "fetchedAt": "2026-12-04T22:32:58.062Z"
   },
   {
    "mid": "a60614000000",
@@ -2438,14 +2438,14 @@
    "listNo": "1489670",
    "seq": "1",
    "boardSido": "전북특별자치도",
-   "title": "전북특별자치도 김제시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "전북특별자치도 김제시 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "128.21KB",
+   "sizeLabel": "91.54KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60614000000&bid=0088&act=view&list_no=1489670&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0088&list_no=1489670&seq=1",
-   "sha256": "8259420d4e6cf49f45c8f3005ed019bb566c2e1dfe5442f9af3e4430e170ffa9",
-   "fetchedAt": "2026-10-17T11:15:59.089Z"
+   "sha256": "a8ce75fe2cc4ec6e1749174d8e2f816c143dc5cda2ad16b28b86d24e53ebcad5",
+   "fetchedAt": "2026-12-04T22:32:59.448Z"
   },
   {
    "mid": "a60614000000",
@@ -2453,14 +2453,14 @@
    "listNo": "1489669",
    "seq": "1",
    "boardSido": "전북특별자치도",
-   "title": "전북특별자치도 남원시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "전북특별자치도 남원시 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "116.25KB",
+   "sizeLabel": "127.93KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60614000000&bid=0088&act=view&list_no=1489669&tag=&nPage=1",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0088&list_no=1489669&seq=1",
-   "sha256": "396b944227ea27b7a1e484316e532ba10468b18d8d710f969c8495db54e4764a",
-   "fetchedAt": "2026-10-17T11:15:59.946Z"
+   "sha256": "e58be011b18106cda69cfc60e83c84e2c3595813ca945d9935119d19813b89f3",
+   "fetchedAt": "2026-12-04T22:33:00.831Z"
   },
   {
    "mid": "a60614000000",
@@ -2468,14 +2468,14 @@
    "listNo": "1489668",
    "seq": "1",
    "boardSido": "전북특별자치도",
-   "title": "전북특별자치도 정읍시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "전북특별자치도 정읍시 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "151.63KB",
+   "sizeLabel": "139.2KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60614000000&bid=0088&act=view&list_no=1489668&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0088&list_no=1489668&seq=1",
-   "sha256": "25b6e054dcc95adc04a5969068057079c60dc6efdec2267d7794c871059e6b14",
-   "fetchedAt": "2026-10-17T11:19:08.745Z"
+   "sha256": "9dae22e14db06c890e14834132b69a4c3fda7814608a65173d89755340aaa775",
+   "fetchedAt": "2026-12-04T22:33:02.351Z"
   },
   {
    "mid": "a60614000000",
@@ -2483,14 +2483,14 @@
    "listNo": "1489667",
    "seq": "1",
    "boardSido": "전북특별자치도",
-   "title": "전북특별자치도 익산시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "전북특별자치도 익산시 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "143.39KB",
+   "sizeLabel": "109.69KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60614000000&bid=0088&act=view&list_no=1489667&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0088&list_no=1489667&seq=1",
-   "sha256": "ee24a0b4cd1f35d391b2227a269bef2fc301594913aebb94c10fb968d8040265",
-   "fetchedAt": "2026-10-17T11:19:09.603Z"
+   "sha256": "f54e97e70cf9d4fc8bfb5f280cebf33b2de63d341b7e46ca53f5a31f02468f23",
+   "fetchedAt": "2026-12-04T22:33:03.730Z"
   },
   {
    "mid": "a60614000000",
@@ -2498,14 +2498,14 @@
    "listNo": "1489666",
    "seq": "1",
    "boardSido": "전북특별자치도",
-   "title": "전북특별자치도 군산시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "전북특별자치도 군산시 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "226.33KB",
+   "sizeLabel": "165.73KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60614000000&bid=0088&act=view&list_no=1489666&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0088&list_no=1489666&seq=1",
-   "sha256": "98e29eb1e0ca84f5adcdd5a88477808300cc074e230d9f9c480bc9cd67fa67ff",
-   "fetchedAt": "2026-10-17T11:19:10.477Z"
+   "sha256": "803f822a249d8b181e0e9576fe85c01f23030ae8c95fdad623cee54fdb3bef15",
+   "fetchedAt": "2026-12-04T22:33:05.267Z"
   },
   {
    "mid": "a60614000000",
@@ -2513,14 +2513,14 @@
    "listNo": "1489665",
    "seq": "1",
    "boardSido": "전북특별자치도",
-   "title": "전북특별자치도 전주시 통합돌봄 서비스 메뉴판(26년 3월 기준)입니다.",
+   "title": "전북특별자치도 전주시 통합돌봄 서비스 메뉴판(26년 11월 기준)입니다.",
    "postedAt": "2026-03-20",
    "file": "메뉴판.pdf",
-   "sizeLabel": "160.42KB",
+   "sizeLabel": "164.17KB",
    "viewUrl": "https://www.mohw.go.kr/board.es?mid=a60614000000&bid=0088&act=view&list_no=1489665&tag=&nPage=2",
    "downloadUrl": "https://www.mohw.go.kr/boardDownload.es?bid=0088&list_no=1489665&seq=1",
-   "sha256": "bde803c25fa449fcea5ae00f15b1a8bcedd9732c2a38337780812fa5c885dab3",
-   "fetchedAt": "2026-10-17T11:19:11.367Z"
+   "sha256": "e1c091a4310151b39bc562c2683f99d377aab9c63306ba5aa315e7c167e21529",
+   "fetchedAt": "2026-12-04T22:33:06.787Z"
   },
   {
    "mid": "a60615000000",
