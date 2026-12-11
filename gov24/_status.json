@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "detail": "수집 완료",
-  "checkedAt": "2026-12-10T05:42:51.875Z",
+  "checkedAt": "2026-12-11T07:37:17.124Z",
   "counts": {
-    "serviceList": 10874,
-    "supportConditions": 10874,
-    "serviceDetail": 10874
+    "serviceList": 10872,
+    "supportConditions": 10872,
+    "serviceDetail": 10872
   }
 }
