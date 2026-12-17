@@ -1,13 +1,11 @@
 {
- "checkedAt": "2026-12-16T22:39:50.606Z",
- "date": "2026-12-17",
+ "checkedAt": "2026-12-17T19:45:16.583Z",
+ "date": "2026-12-18",
  "mode": "daily",
  "gate": {
   "ok": false,
   "warnings": [
-   "bokjiro-central: 수집 실패 — fetch failed",
-   "bokjiro-local: 수집 실패 — fetch failed",
-   "mohw: 수집 실패 — 실행 실패: ingest.ts (Command failed: npx tsx pipeline/src/mohw/ingest.ts)"
+   "bokjiro-local: 원천이 알려 준 건수(4,841)와 받은 건수(1,000)가 달라요"
   ]
  },
  "sources": [
@@ -15,75 +13,20 @@
    "source": "gov24",
    "status": "ok",
    "total": 10858,
-   "previous": 10860,
+   "previous": 10858,
    "added": 0,
-   "removed": 2,
-   "changed": 81,
+   "removed": 0,
+   "changed": 0,
    "expected": 10858,
    "sample": {
     "added": [],
-    "removed": [
-     "505000000102",
-     "505000000127"
-    ],
-    "changed": [
-     "134200005007",
-     "154300005024",
-     "154300005050",
-     "155000000015",
-     "155000000023",
-     "174100000034",
-     "303000000320",
-     "306000000226",
-     "311000000147",
-     "378000000139",
-     "378000000159",
-     "393000000130",
-     "393000000133",
-     "397000000119",
-     "397000000130",
-     "402000000134",
-     "402000000153",
-     "405000000671",
-     "416000000106",
-     "417000000136",
-     "420000000155",
-     "420000000172",
-     "422000000104",
-     "423000000470",
-     "427000000191",
-     "427000000229",
-     "427000000247",
-     "430000000151",
-     "431000000111",
-     "450000000147",
-     "507000000757",
-     "547000000150",
-     "547000000151",
-     "547000000152",
-     "547000000153",
-     "547000000154",
-     "547000000155",
-     "554000000116",
-     "554000000157",
-     "554000000189",
-     "554000000205",
-     "559000000108",
-     "569000000337",
-     "569000000340",
-     "569000000341",
-     "626000000617",
-     "626000000680",
-     "629000000170",
-     "629000000187",
-     "629000000798"
-    ]
+    "removed": [],
+    "changed": []
    }
   },
   {
    "source": "bokjiro-central",
-   "status": "error",
-   "detail": "fetch failed",
+   "status": "ok",
    "total": 461,
    "previous": 461,
    "added": 0,
@@ -98,24 +41,25 @@
   },
   {
    "source": "bokjiro-local",
-   "status": "error",
-   "detail": "fetch failed",
+   "status": "ok",
    "total": 1000,
    "previous": 1000,
    "added": 0,
    "removed": 0,
-   "changed": 0,
-   "expected": 4840,
+   "changed": 2,
+   "expected": 4841,
    "sample": {
     "added": [],
     "removed": [],
-    "changed": []
+    "changed": [
+     "WLF00001420",
+     "WLF00002359"
+    ]
    }
   },
   {
    "source": "mohw",
-   "status": "error",
-   "detail": "실행 실패: ingest.ts (Command failed: npx tsx pipeline/src/mohw/ingest.ts)",
+   "status": "ok",
    "total": 230,
    "previous": 230,
    "added": 0,
@@ -130,8 +74,18 @@
   }
  ],
  "bokjiroDetail": {
-  "central": null,
-  "local": null
+  "central": {
+   "fetched": 0,
+   "cached": 461,
+   "remaining": 0,
+   "stale": 0
+  },
+  "local": {
+   "fetched": 2,
+   "cached": 998,
+   "remaining": 0,
+   "stale": 0
+  }
  },
  "moneyChanged": {
   "count": 0,
