@@ -1,16 +1,30 @@
 {
-  "checkedAt": "2026-12-24T20:38:22.122Z",
+  "checkedAt": "2026-12-25T20:32:45.688Z",
   "central": {
-    "status": "error",
-    "message": "fetch failed"
+    "status": "ok",
+    "list": 461,
+    "refreshed": 0,
+    "detail": {
+      "fetched": 0,
+      "cached": 461,
+      "remaining": 0,
+      "stale": 0
+    }
   },
   "local": {
-    "status": "error",
-    "message": "fetch failed"
+    "status": "ok",
+    "list": 1000,
+    "refreshed": 4,
+    "detail": {
+      "fetched": 4,
+      "cached": 996,
+      "remaining": 0,
+      "stale": 0
+    }
   },
   "budget": {
     "central": 1,
-    "local": 1,
-    "date": "2026-12-25"
+    "local": 14,
+    "date": "2026-12-26"
   }
 }
